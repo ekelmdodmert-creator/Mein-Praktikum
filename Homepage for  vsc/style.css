@@ -1,0 +1,320 @@
+body {
+    font-family: Arial;
+    background-color: rgb(156, 243, 172);
+    margin: 20px;
+    transition: all 0.4s;
+}
+
+/* TITLES */
+
+.Titel,
+.Titel2,
+.Titel3,
+.Titel4,
+.Titel67 {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* INFO GRID */
+
+.info-grid {
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+    align-items: flex-start;
+}
+
+/* DROPDOWNS */
+
+.dropdown {
+    flex: 1;
+    background-color: rgb(186, 185, 210);
+    border-radius: 12px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.dropdown:hover,
+.learn-card:hover,
+.sutun:hover {
+    transform: scale(1.02);
+}
+
+/* SUMMARY */
+
+summary {
+    padding: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    list-style: none;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+/* CONTENT */
+
+.content {
+    padding: 0 20px 20px 20px;
+}
+
+.content p {
+    line-height: 1.5;
+}
+
+/* OPEN COLOR */
+
+.dropdown[open] {
+    background-color: rgb(210, 210, 235);
+}
+
+.learn-card[open] {
+    background-color: rgb(240, 240, 255);
+}
+
+/* TECHNOLOGY SECTION */
+
+.box3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.sutun {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.logo {
+    width: 120px;
+    margin-top: 10px;
+}
+
+.logosql {
+    width: 180px;
+    margin-top: 10px;
+}
+
+/* LEARN GRID */
+
+.learn-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+    align-items: start;
+}
+
+.learn-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+/* HOBBY SECTION */
+
+.hobby-box {
+    background-color: rgb(20, 192, 143);
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+
+.hobby-box ul {
+    padding-left: 20px;
+}
+
+.hobby-box li {
+    margin-top: 10px;
+}
+
+
+.Titel5 {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.tage-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.tag-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.tag-card:hover {
+    transform: scale(1.02);
+}
+
+.tag-card ul {
+    margin-top: 10px;
+}
+
+.ending {
+    text-align: center;
+
+}
+
+
+/* BUTTON */
+
+.button {
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    display: block;
+    margin: 30px auto;
+    background-color: rgb(70, 70, 70);
+    color: white;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: scale(1.05);
+}
+
+/* DARKMODE */
+
+.darkmode {
+    background-color: #1f1f1f;
+    color: white;
+    transition: 0.3s;
+}
+
+/* TEXTS */
+
+.darkmode h1,
+.darkmode h2,
+.darkmode h3,
+.darkmode p,
+.darkmode li,
+.darkmode summary {
+    color: white;
+}
+
+/* BOXES */
+
+.darkmode .dropdown,
+.darkmode .learn-card,
+.darkmode .sutun,
+.darkmode .hobby-box,
+.darkmode .tag-card {
+    background-color: #2f2f2f;
+    color: white;
+}
+
+/* OPENED DROPDOWNS */
+
+.darkmode .dropdown[open],
+.darkmode .learn-card[open] {
+    background-color: #3a3a3a;
+}
+
+/* BUTTON IN DARKMODE */
+
+.darkmode .button {
+    background-color: white;
+    color: black;
+}
+
+
+/* FUNKTIONEN */
+
+.funktion-box {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+/* BUTTONS */
+
+.button,
+.top-button {
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: rgb(70, 70, 70);
+    color: white;
+    transition: 0.3s;
+}
+
+.button:hover,
+.top-button:hover {
+    transform: scale(1.05);
+}
+
+/* CLOCK */
+
+.uhrzeit {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* TOP BUTTON */
+
+.top-button {
+    display: block;
+    margin: 30px auto;
+}
+
+/* DARKMODE */
+
+body.darkmode {
+    background-color: #1f1f1f !important;
+    color: white;
+}
+
+.darkmode h1,
+.darkmode h2,
+.darkmode h3,
+.darkmode p,
+.darkmode li,
+.darkmode summary {
+    color: white;
+}
+
+.darkmode .dropdown,
+.darkmode .learn-card,
+.darkmode .sutun,
+.darkmode .hobby-box,
+.darkmode .tag-card {
+    background-color: #2f2f2f;
+    color: white;
+}
+
+.darkmode .dropdown[open],
+.darkmode .learn-card[open] {
+    background-color: #3a3a3a;
+}
+
+.darkmode .button,
+.darkmode .top-button {
+    background-color: white;
+    color: black;
+}
+
